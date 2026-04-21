@@ -1,0 +1,21 @@
+{
+  "expo": {
+    "name": "My Sweet Tasks",
+    "slug": "todoapp-reactnative",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "scheme": "mysweettasks",
+    "ios": {
+      "supportsTablet": false
+    },
+    "android": {
+      "package": "com.todoapp.mysweettasks",
+      "edgeToEdgeEnabled": true
+    },
+    "plugins": [
+      "expo-router"
+    ]
+  }
+}
